@@ -36,7 +36,6 @@ He is pursuing a B.Tech in Artificial Intelligence & Machine Learning at Rajalak
 - FIFA 2026 World Cup Predictor: ML pipeline and React web app running 10,000+ Monte Carlo simulations, validated on 2022 WC finalists (https://github.com/Mukilan-s18/FIFA-2026-WINNER-PREDICTION-MODEL)
 - AeroWeather Dashboard: Glassmorphic React 19 + Vite weather dashboard with live radar and CI/CD (https://github.com/Mukilan-s18/weather-app)
 - MNIST ANN Digit Classifier: TensorFlow/Keras ANN (98.08% accuracy) with MLflow tracking and Gradio demo (https://github.com/Mukilan-s18/mnist-ann-classifier)
-- Deep Learning Lab (Apple MPS): PyTorch 2.x CNN, LSTM, Autoencoder, and GAN experiments accelerated on Apple Silicon MPS using NASA telemetry & clinical datasets (https://github.com/Mukilan-s18/Deep-Learning)
 
 ## Honors & Certifications
 - Winner Position (1st Place): Online Workshop on AI/ML using Manufacturing Analytics (MANGO Platform) organized by Walmart Center for Tech Excellence, IIT Madras (June 2026).

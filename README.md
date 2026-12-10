@@ -17,7 +17,7 @@
 <hr />
 
 ## 🚀 About Me
-I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud-native SaaS systems—turning complex data into intelligent models and scalable applications across 28+ public repositories on GitHub.
+I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud-native SaaS systems—turning complex data into intelligent models and scalable applications.
 
 ## 🛠 Skills & Technologies
 
@@ -46,7 +46,7 @@ I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi 
 ## ✨ Key Features of This Portfolio
 - **Immersive 3D Experiences:** Powered by React Three Fiber, Rapier physics, and Drei.
 - **Fluid Animations:** Complex layout animations driven by Framer Motion.
-- **Complete GitHub Showcase:** Synchronized with all 28 public GitHub repositories, tech stack, honours, and certifications.
+- **Complete GitHub Showcase:** Synchronized with all engineering projects, tech stack, honours, and certifications from GitHub.
 - **Responsive Design:** Mobile-first approach using Tailwind CSS.
 - **Performance Optimized:** Fast bundling and HMR with Vite.
 

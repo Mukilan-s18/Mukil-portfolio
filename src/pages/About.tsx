@@ -414,7 +414,7 @@ export default function About() {
               </p>
 
               <p>
-                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow—from Apple Silicon MPS-accelerated neural architectures on NASA telemetry to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
+                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow—from anomaly detection with PatchCore and ResNet18 spectrograms to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
               </p>
 
               <p>
@@ -422,7 +422,7 @@ export default function About() {
               </p>
 
               <p>
-                Across 28+ public repositories on GitHub, I've built agentic AI pipelines like Industrial Operations Brain (LangGraph, Gemini, RAG + IoT), real-time edge vision systems like StampedeZero and PatchCore Defect Detection, and high-concurrency Go &amp; cloud SaaS engines like TierGuard and ConfigGuard on Azure Container Apps.
+                On GitHub, I've built agentic AI pipelines like Industrial Operations Brain (LangGraph, Gemini, RAG + IoT) and CompileAI, real-time edge vision systems like StampedeZero, and high-concurrency Go &amp; cloud SaaS engines like TierGuard and ConfigGuard on Azure Container Apps.
               </p>
 
               <p>
