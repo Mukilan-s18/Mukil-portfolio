@@ -22,7 +22,7 @@ export interface TechItem {
 
 export const personalInfo = {
   name: "Mukilan S",
-  title: "AI/ML Specialist & Full-Stack Developer",
+  title: "AI/ML Specialist & Full Stack Developer",
   location: "Chennai, Tamil Nadu, India",
   email: "mukilans25361@gmail.com",
   campusEmail: "mukilan.s.2024.aiml@rajalakshmi.edu.in",
@@ -31,7 +31,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/mukilan-s2486",
   website: "https://mukilans.vercel.app",
   summary:
-    "AI/ML engineering student building production-ready machine learning models, agentic AI workflows, and full-stack & cloud SaaS applications. Experienced across Python, Go, PyTorch, LangGraph, FastAPI, Next.js, and distributed cloud infrastructure, turning complex data into intelligent, scalable software.",
+    "AI/ML engineering student building production ready machine learning models, agentic AI workflows, and full stack & cloud SaaS applications. Experienced across Python, Go, PyTorch, LangGraph, FastAPI, Next.js, and distributed cloud infrastructure, turning complex data into intelligent, scalable software.",
   education: {
     degree: "B.Tech in Artificial Intelligence and Machine Learning",
     institution: "Rajalakshmi Engineering College, Chennai",
@@ -43,7 +43,7 @@ export const personalInfo = {
       company: "Altruisty Innovation Pvt Ltd",
       date: "February 2026",
       details: [
-        "Completed a 15-day internship in Generative AI, gaining hands-on experience with LLMs and end-to-end AI workflows.",
+        "Completed a 15 day internship in Generative AI, gaining hands on experience with LLMs and end to end AI workflows.",
       ],
     },
   ],
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     tech: "YOLOv8 • PyTorch • FastAPI • React",
     thumbnail: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/StampedeZero",
-    description: "Real-time edge AI platform for crowd safety, density estimation, and early stampede detection using YOLOv8, PyTorch, FastAPI, and React.",
+    description: "Real time edge AI platform for crowd safety, density estimation, and early stampede detection using YOLOv8, PyTorch, FastAPI, and React.",
     featured: true,
   },
   {
@@ -103,15 +103,15 @@ export const projects: Project[] = [
     tech: "Go • Redis • PostgreSQL • HTMX",
     thumbnail: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/TierGuard-Entitlements-Engine",
-    description: "Ultra-low-latency SaaS entitlements and real-time usage metering engine (<3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX.",
+    description: "Ultra low latency SaaS entitlements and real time usage metering engine (<3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX.",
     featured: true,
   },
   {
-    title: "Bike-Share Ops Planner",
+    title: "Bike Share Ops Planner",
     tech: "LightGBM • Chronos • MAPIE • SHAP",
     thumbnail: "https://images.unsplash.com/photo-1571068316344-75bc76f77890?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/bikeshare-ops-planner",
-    description: "Zero-leakage hourly bike-share demand forecaster & fleet planner with Optuna LightGBM (0.8956 R²), Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit.",
+    description: "Zero leakage hourly bike share demand forecaster & fleet planner with Optuna LightGBM (0.8956 R²), Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit.",
     featured: true,
   },
   {
@@ -119,7 +119,7 @@ export const projects: Project[] = [
     tech: "Go • Azure • OpenTofu • Docker",
     thumbnail: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS",
-    description: "Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with atomic concurrency locking, OpenTofu/Terraform IaC, and A01 to A12 compliance.",
+    description: "Multi tenant cloud configuration comparison SaaS on Azure Container Apps with atomic concurrency locking, OpenTofu/Terraform IaC, and A01 to A12 compliance.",
     featured: true,
   },
   {
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     tech: "Python • FastAPI • Next.js • OpenAI",
     thumbnail: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/CompileAI",
-    description: "7-stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications (UI, API, DB, Auth).",
+    description: "7 stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications (UI, API, DB, Auth).",
     featured: true,
   },
   {
@@ -135,7 +135,7 @@ export const projects: Project[] = [
     tech: "Python • FastAPI • LLM • Docker",
     thumbnail: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=2068&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline",
-    description: "High-performance async crawler, multi-tier LLM structuring, and entity resolution pipeline for AI startups, products, and research papers.",
+    description: "High performance async crawler, multi tier LLM structuring, and entity resolution pipeline for AI startups, products, and research papers.",
     featured: true,
   },
   {
@@ -183,7 +183,7 @@ export const projects: Project[] = [
     tech: "TensorFlow • Keras • MLflow • Gradio",
     thumbnail: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/mnist-ann-classifier",
-    description: "End-to-end MNIST digit classification ANN (98.08% test accuracy, 0.98 F1-score) with MLflow tracking, CI/CD, and interactive Gradio browser demo.",
+    description: "End to end MNIST digit classification ANN (98.08% test accuracy, 0.98 F1 score) with MLflow tracking, CI/CD, and interactive Gradio browser demo.",
     featured: true,
   },
   {

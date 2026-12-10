@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Mukilan S • AI/ML & Full-Stack Developer</h1>
-  <p>Building production-ready ML models, agentic AI workflows & scalable full-stack/cloud systems.</p>
+  <h1>Mukilan S • AI/ML & Full Stack Developer</h1>
+  <p>Building production ready ML models, agentic AI workflows & scalable full stack & cloud systems.</p>
   <br />
   <a href="https://mukilans.vercel.app">
     <img src="preview.png" alt="Portfolio Preview" width="100%" style="border-radius: 12px; border: 1px solid #333;" />
@@ -17,7 +17,7 @@
 <hr />
 
 ## 🚀 About Me
-I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud-native SaaS systems, turning complex data into intelligent models and scalable applications.
+I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud native SaaS systems, turning complex data into intelligent models and scalable applications.
 
 ## 🛠 Skills & Technologies
 
@@ -28,7 +28,7 @@ I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi 
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-### Full-Stack, Cloud & Systems
+### Full Stack, Cloud & Systems
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -47,7 +47,7 @@ I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi 
 - **Immersive 3D Experiences:** Powered by React Three Fiber, Rapier physics, and Drei.
 - **Fluid Animations:** Complex layout animations driven by Framer Motion.
 - **Complete GitHub Showcase:** Synchronized with all engineering projects, tech stack, honours, and certifications from GitHub.
-- **Responsive Design:** Mobile-first approach using Tailwind CSS.
+- **Responsive Design:** Mobile first approach using Tailwind CSS.
 - **Performance Optimized:** Fast bundling and HMR with Vite.
 
 ## 📬 Let's Connect

@@ -152,7 +152,7 @@ export default function About() {
                             </div>
                         </div>
                         <div class="skill-category">
-                            <h3>Full-Stack, Cloud &amp; Systems</h3>
+                            <h3>Full Stack, Cloud &amp; Systems</h3>
                             <div class="skill-tags">
                                 <span class="skill-tag">Go</span>
                                 <span class="skill-tag">TypeScript</span>
@@ -414,7 +414,7 @@ export default function About() {
               </p>
 
               <p>
-                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow, from anomaly detection with PatchCore and ResNet18 spectrograms to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
+                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow, from anomaly detection with PatchCore and ResNet18 spectrograms to zero leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
               </p>
 
               <p>
@@ -422,15 +422,15 @@ export default function About() {
               </p>
 
               <p>
-                On GitHub, I've built agentic AI pipelines like Industrial Operations Brain (LangGraph, Gemini, RAG + IoT) and CompileAI, real-time edge vision systems like StampedeZero, and high-concurrency Go &amp; cloud SaaS engines like TierGuard and ConfigGuard on Azure Container Apps.
+                On GitHub, I've built agentic AI pipelines like Industrial Operations Brain (LangGraph, Gemini, RAG + IoT) and CompileAI, real time edge vision systems like StampedeZero, and high concurrency Go &amp; cloud SaaS engines like TierGuard and ConfigGuard on Azure Container Apps.
               </p>
 
               <p>
-                On the full-stack side, I craft interactive web applications using React 19, Next.js, TypeScript, FastAPI, Supabase, Firebase, and Three.js, combining predictive intelligence with clean, responsive software engineering.
+                On the full stack side, I craft interactive web applications using React 19, Next.js, TypeScript, FastAPI, Supabase, Firebase, and Three.js, combining predictive intelligence with clean, responsive software engineering.
               </p>
 
               <p>
-                My goal is to keep pushing the boundaries of applied AI, MLOps, and scalable cloud architecture by building, learning, and deploying systems that solve real-world problems.
+                My goal is to keep pushing the boundaries of applied AI, MLOps, and scalable cloud architecture by building, learning, and deploying systems that solve real world problems.
               </p>
             </div>
           </div>
