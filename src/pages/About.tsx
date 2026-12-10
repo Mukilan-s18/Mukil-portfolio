@@ -52,14 +52,14 @@ export default function About() {
 
     const honoursHtml = honours.map(h => `
       <div class="education-item" style="border-left: 3px solid #ffb703;">
-        <h3>🏆 ${h.title} — <span style="color: #ffb703;">${h.award}</span></h3>
+        <h3>🏆 ${h.title} - <span style="color: #ffb703;">${h.award}</span></h3>
         <p style="color: #888; font-size: 12px; margin-bottom: 6px;">${h.issuer} | ${h.date}</p>
         <p>${h.description}</p>
       </div>
     `).join('');
 
     const certsHtml = certificates.map(c => `
-      <div class="strength-item"><span>🏆</span> <p>${c.title} — ${c.tech}</p></div>
+      <div class="strength-item"><span>🏆</span> <p>${c.title} (${c.tech})</p></div>
     `).join('');
 
     const resumeHTML = `
@@ -414,7 +414,7 @@ export default function About() {
               </p>
 
               <p>
-                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow—from anomaly detection with PatchCore and ResNet18 spectrograms to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
+                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow, from anomaly detection with PatchCore and ResNet18 spectrograms to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
               </p>
 
               <p>
@@ -426,11 +426,11 @@ export default function About() {
               </p>
 
               <p>
-                On the full-stack side, I craft interactive web applications using React 19, Next.js, TypeScript, FastAPI, Supabase, Firebase, and Three.js—combining predictive intelligence with clean, responsive software engineering.
+                On the full-stack side, I craft interactive web applications using React 19, Next.js, TypeScript, FastAPI, Supabase, Firebase, and Three.js, combining predictive intelligence with clean, responsive software engineering.
               </p>
 
               <p>
-                My goal is to keep pushing the boundaries of applied AI, MLOps, and scalable cloud architecture—building, learning, and deploying systems that solve real-world problems.
+                My goal is to keep pushing the boundaries of applied AI, MLOps, and scalable cloud architecture by building, learning, and deploying systems that solve real-world problems.
               </p>
             </div>
           </div>

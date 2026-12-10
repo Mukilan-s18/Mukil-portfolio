@@ -17,7 +17,7 @@
 <hr />
 
 ## 🚀 About Me
-I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud-native SaaS systems—turning complex data into intelligent models and scalable applications.
+I am an **Artificial Intelligence and Machine Learning** student at Rajalakshmi Engineering College, Chennai (Class of 2028). I specialize in Python, Go, PyTorch, LangGraph, FastAPI, React/Next.js, and cloud-native SaaS systems, turning complex data into intelligent models and scalable applications.
 
 ## 🛠 Skills & Technologies
 

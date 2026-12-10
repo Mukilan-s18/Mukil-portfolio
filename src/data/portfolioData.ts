@@ -31,7 +31,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/mukilan-s2486",
   website: "https://mukilans.vercel.app",
   summary:
-    "AI/ML engineering student building production-ready machine learning models, agentic AI workflows, and full-stack & cloud SaaS applications. Experienced across Python, Go, PyTorch, LangGraph, FastAPI, Next.js, and distributed cloud infrastructure—turning complex data into intelligent, scalable software.",
+    "AI/ML engineering student building production-ready machine learning models, agentic AI workflows, and full-stack & cloud SaaS applications. Experienced across Python, Go, PyTorch, LangGraph, FastAPI, Next.js, and distributed cloud infrastructure, turning complex data into intelligent, scalable software.",
   education: {
     degree: "B.Tech in Artificial Intelligence and Machine Learning",
     institution: "Rajalakshmi Engineering College, Chennai",
@@ -167,7 +167,7 @@ export const projects: Project[] = [
     tech: "Scikit-Learn • XGBoost • React • Firebase",
     thumbnail: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/FIFA-2026-WINNER-PREDICTION-MODEL",
-    description: "Machine learning pipeline & React web app using Elo ratings and 10,000+ Monte Carlo simulations—validated by accurately predicting both 2022 WC finalists.",
+    description: "Machine learning pipeline & React web app using Elo ratings and 10,000+ Monte Carlo simulations, validated by accurately predicting both 2022 WC finalists.",
     featured: true,
   },
   {
