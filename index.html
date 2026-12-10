@@ -12,7 +12,7 @@
   <meta name="description"
     content="Official portfolio and website of Mukilan S (Mukilan-s18). AI/ML Specialist &amp; Full-Stack Developer building intelligent machine learning models, agentic workflows, and high-performance web applications." />
   <meta name="keywords"
-    content="Mukilan, Mukilan S, Mukilan Subramani, Mukilan S Portfolio, Mukilan Website, Mukilans Vercel App, Mukilan-s18, Mukilan Developer, Mukilan AI ML, AI ML Engineer, Full Stack Developer, Rajalakshmi Engineering College, Chennai, PyTorch, React, Next.js, LangGraph, Python Developer" />
+    content="Mukilan, Mukilan S, Mukilan Subramani, Mukilan S Portfolio, Mukilan Website, Mukilans Vercel App, Mukilan-s18, Mukilan Developer, Mukilan AI ML, AI ML Engineer, Full Stack Developer, Rajalakshmi Engineering College, Chennai, Python, Go, PyTorch, TensorFlow, LightGBM, LangGraph, React, Next.js, FastAPI, Redis, Azure, Docker" />
   <meta name="author" content="Mukilan S" />
   <meta name="creator" content="Mukilan S" />
   <meta name="publisher" content="Mukilan S" />
@@ -85,7 +85,7 @@
         "about": { "@id": "https://mukilans.vercel.app/#person" },
         "mainEntity": { "@id": "https://mukilans.vercel.app/#person" },
         "dateCreated": "2024-01-01T00:00:00Z",
-        "dateModified": "2026-11-23T00:00:00Z"
+        "dateModified": "2026-12-10T00:00:00Z"
       },
       {
         "@type": "Person",
@@ -120,17 +120,29 @@
           "Machine Learning",
           "Deep Learning",
           "Python",
+          "Go",
           "PyTorch",
           "TensorFlow",
+          "Keras",
           "Scikit-Learn",
+          "LightGBM",
           "YOLOv8",
           "Computer Vision",
+          "Time-Series Forecasting",
           "FastAPI",
           "React",
           "Next.js",
           "TypeScript",
           "Tailwind CSS",
           "Three.js",
+          "HTMX",
+          "Redis",
+          "PostgreSQL",
+          "Supabase",
+          "Firebase",
+          "Docker",
+          "Azure Container Apps",
+          "Terraform",
           "LangGraph",
           "Generative AI",
           "Full-Stack Web Development"
@@ -144,10 +156,10 @@
           {
             "@type": "SoftwareApplication",
             "position": 1,
-            "name": "GraphOne AI Data Pipeline",
-            "description": "Graph-based AI data intelligence pipeline for structured & unstructured knowledge processing.",
-            "applicationCategory": "DeveloperApplication",
-            "url": "https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline",
+            "name": "Industrial Operations Brain",
+            "description": "Agentic AI system for industrial knowledge intelligence fusing RAG, Knowledge Graph, and live IoT telemetry with LangGraph, Gemini, and Next.js.",
+            "applicationCategory": "BusinessApplication",
+            "url": "https://github.com/Mukilan-s18/Industrial-Operations-Brain",
             "author": { "@id": "https://mukilans.vercel.app/#person" }
           },
           {
@@ -162,18 +174,55 @@
           {
             "@type": "SoftwareApplication",
             "position": 3,
-            "name": "Industrial Operations Brain",
-            "description": "Agentic AI pipeline utilizing RAG and LangGraph for industrial manufacturing operations.",
-            "applicationCategory": "BusinessApplication",
-            "url": "https://github.com/Mukilan-s18/Industrial-Operations-Brain",
+            "name": "TierGuard Entitlements Engine",
+            "description": "Ultra-low-latency SaaS entitlements and real-time usage metering engine (<3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX.",
+            "applicationCategory": "DeveloperApplication",
+            "url": "https://github.com/Mukilan-s18/TierGuard-Entitlements-Engine",
             "author": { "@id": "https://mukilans.vercel.app/#person" }
           },
           {
             "@type": "SoftwareApplication",
             "position": 4,
+            "name": "Bike-Share Ops Planner",
+            "description": "Zero-leakage hourly bike-share demand forecaster and fleet planner using LightGBM, Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit.",
+            "applicationCategory": "BusinessApplication",
+            "url": "https://github.com/Mukilan-s18/bikeshare-ops-planner",
+            "author": { "@id": "https://mukilans.vercel.app/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 5,
+            "name": "ConfigGuard (UC-04) Cloud SaaS",
+            "description": "Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with Go, OpenTofu/Terraform, and atomic concurrency locking.",
+            "applicationCategory": "DeveloperApplication",
+            "url": "https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS",
+            "author": { "@id": "https://mukilans.vercel.app/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 6,
+            "name": "CompileAI",
+            "description": "7-stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications.",
+            "applicationCategory": "DeveloperApplication",
+            "url": "https://github.com/Mukilan-s18/CompileAI",
+            "author": { "@id": "https://mukilans.vercel.app/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 7,
+            "name": "GraphOne AI Data Pipeline",
+            "description": "Graph-based AI data intelligence pipeline with async crawling, multi-tier LLM structuring, and entity resolution.",
+            "applicationCategory": "DeveloperApplication",
+            "url": "https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline",
+            "author": { "@id": "https://mukilans.vercel.app/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "position": 8,
             "name": "Ecosphere Management Platform",
-            "description": "Full-stack ecological and resource management platform built with Next.js, Supabase, and TypeScript.",
+            "description": "Full-stack ESG monitoring and sustainability platform built with Next.js, Supabase, and TypeScript.",
             "applicationCategory": "WebApplication",
+            "url": "https://github.com/Mukilan-s18/Ecosphere-Management-Platform",
             "author": { "@id": "https://mukilans.vercel.app/#person" }
           }
         ]
@@ -216,36 +265,61 @@
         <section id="technical-skills">
           <h2>Core Technical Stack &amp; Skills</h2>
           <ul>
-            <li><strong>AI &amp; Machine Learning:</strong> Python, PyTorch, TensorFlow, Scikit-Learn, YOLOv8, Computer Vision, Deep Learning, Data Analytics, NumPy, Pandas</li>
-            <li><strong>Generative AI &amp; Agents:</strong> LangGraph, RAG (Retrieval-Augmented Generation), Gemini API, Prompt Engineering, Agentic AI Architectures</li>
-            <li><strong>Full-Stack &amp; Web Development:</strong> React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js, React Three Fiber, HTML5, CSS3</li>
-            <li><strong>Backend &amp; DevOps:</strong> FastAPI, Node.js, Supabase, PostgreSQL, Docker, Git, GitHub, REST APIs</li>
+            <li><strong>AI &amp; Machine Learning:</strong> Python, PyTorch, TensorFlow, Keras, Scikit-Learn, LightGBM, XGBoost, YOLOv8, Computer Vision, Time-Series Forecasting, MAPIE, SHAP, NumPy, Pandas</li>
+            <li><strong>Generative AI &amp; Agents:</strong> LangGraph, RAG (Retrieval-Augmented Generation), Gemini API, OpenAI, Prompt Engineering, Agentic AI Architectures</li>
+            <li><strong>Full-Stack &amp; Web Development:</strong> React 19, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, Three.js, React Three Fiber, HTMX, Streamlit, Gradio</li>
+            <li><strong>Backend, Cloud &amp; Systems:</strong> Go, FastAPI, Node.js, Redis, PostgreSQL, Supabase, Firebase, Docker, Azure Container Apps, OpenTofu / Terraform, MLflow, GitHub Actions</li>
           </ul>
         </section>
 
         <section id="featured-projects">
           <h2>Featured Engineering Projects by Mukilan S</h2>
           <article>
-            <h3>GraphOne AI Data Pipeline</h3>
-            <p>Graph-based AI data intelligence pipeline for structured and unstructured knowledge processing with Python, FastAPI, and Docker.</p>
-            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline">github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline</a></p>
-          </article>
-
-          <article>
-            <h3>StampedeZero — Crowd Safety AI</h3>
-            <p>Real-time computer vision crowd density monitoring and early warning system powered by YOLOv8, PyTorch, and FastAPI.</p>
-            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/StampedeZero">github.com/Mukilan-s18/StampedeZero</a></p>
-          </article>
-
-          <article>
             <h3>Industrial Operations Brain</h3>
-            <p>Agentic AI pipeline utilizing RAG and LangGraph for industrial manufacturing operations and predictive maintenance.</p>
+            <p>Agentic AI pipeline utilizing RAG, Knowledge Graph, and live IoT telemetry with LangGraph, Gemini, FastAPI, and Next.js.</p>
             <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/Industrial-Operations-Brain">github.com/Mukilan-s18/Industrial-Operations-Brain</a></p>
           </article>
 
           <article>
+            <h3>StampedeZero — Crowd Safety AI</h3>
+            <p>Real-time computer vision crowd density monitoring and early warning system powered by YOLOv8, PyTorch, FastAPI, and React.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/StampedeZero">github.com/Mukilan-s18/StampedeZero</a></p>
+          </article>
+
+          <article>
+            <h3>TierGuard Entitlements Engine</h3>
+            <p>Ultra-low-latency SaaS entitlements and real-time usage metering engine (&lt;3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/TierGuard-Entitlements-Engine">github.com/Mukilan-s18/TierGuard-Entitlements-Engine</a></p>
+          </article>
+
+          <article>
+            <h3>Bike-Share Ops Planner</h3>
+            <p>Zero-leakage hourly bike-share demand forecaster and fleet planner with Optuna LightGBM, Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/bikeshare-ops-planner">github.com/Mukilan-s18/bikeshare-ops-planner</a></p>
+          </article>
+
+          <article>
+            <h3>ConfigGuard (UC-04) — Cloud Configuration Comparison SaaS</h3>
+            <p>Multi-tenant SaaS on Azure Container Apps with Go, OpenTofu/Terraform, atomic concurrency locking, and A01–A12 compliance.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS">github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS</a></p>
+          </article>
+
+          <article>
+            <h3>CompileAI</h3>
+            <p>7-stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/CompileAI">github.com/Mukilan-s18/CompileAI</a></p>
+          </article>
+
+          <article>
+            <h3>GraphOne AI Data Pipeline</h3>
+            <p>High-performance async crawler, multi-tier LLM structuring, and entity resolution pipeline built with Python, FastAPI, and Docker.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline">github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline</a></p>
+          </article>
+
+          <article>
             <h3>Ecosphere Management Platform</h3>
-            <p>Full-stack environmental and resource management application built with Next.js, Supabase, and TypeScript.</p>
+            <p>Full-stack ESG monitoring and sustainability gamification application built with Next.js, Supabase, and TypeScript.</p>
+            <p>GitHub Repository: <a href="https://github.com/Mukilan-s18/Ecosphere-Management-Platform">github.com/Mukilan-s18/Ecosphere-Management-Platform</a></p>
           </article>
         </section>
 
@@ -254,10 +328,10 @@
           <ul>
             <li><strong>Winner Position (1st Place):</strong> AI/ML using Manufacturing Analytics (MANGO Platform) — Walmart Center for Tech Excellence, IIT Madras (June 2026).</li>
             <li><strong>Generative AI Internship:</strong> Altruisty Innovation Pvt Ltd (February 2026).</li>
-            <li><strong>Deep Learning Onramp:</strong> MathWorks.</li>
-            <li><strong>Data Analytics Job Simulation:</strong> Deloitte.</li>
-            <li><strong>Cybersecurity Job Simulation:</strong> Deloitte.</li>
-            <li><strong>NPTEL / IIT Certifications:</strong> Advanced technical coursework in computer science and engineering.</li>
+            <li><strong>Applied Machine Learning and AI:</strong> CII, Centre for AI.</li>
+            <li><strong>Machine Learning &amp; Deep Learning Onramp:</strong> MathWorks.</li>
+            <li><strong>Data Analytics &amp; Cybersecurity Job Simulations:</strong> Deloitte.</li>
+            <li><strong>NPTEL / IIT Madras Certifications:</strong> Understanding Incubation &amp; Entrepreneurship (96%) and Business Fundamentals for Entrepreneurs (88%).</li>
           </ul>
         </section>
 

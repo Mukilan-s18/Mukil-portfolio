@@ -13,22 +13,35 @@ He is pursuing a B.Tech in Artificial Intelligence & Machine Learning at Rajalak
 - GitHub Profile: https://github.com/Mukilan-s18
 - LinkedIn Profile: https://linkedin.com/in/mukilan-s2486
 - Contact Email: mukilans25361@gmail.com
+- Campus Email: mukilan.s.2024.aiml@rajalakshmi.edu.in
 - Location: Chennai, Tamil Nadu, India
 
 ## Core Technical Skills
-- Artificial Intelligence & Machine Learning: PyTorch, TensorFlow, Scikit-Learn, YOLOv8, Computer Vision, Deep Learning, Predictive Analytics
-- Generative AI & Agentic Systems: LangGraph, RAG (Retrieval-Augmented Generation), Gemini API, LLM Pipelines
-- Backend & Cloud Development: Python, FastAPI, Docker, Supabase, PostgreSQL
-- Frontend & 3D Web: React.js, Next.js, TypeScript, Tailwind CSS, Three.js, React Three Fiber
+- Artificial Intelligence & Machine Learning: Python, PyTorch, TensorFlow, Keras, Scikit-Learn, LightGBM, XGBoost, YOLOv8, PatchCore, ResNet18, MAPIE, SHAP, NumPy, Pandas
+- Generative AI & Agentic Systems: LangGraph, RAG (Retrieval-Augmented Generation), Google Gemini API, OpenAI, LLM Pipelines
+- Backend, Cloud & Distributed Systems: Go, FastAPI, Node.js, Redis, PostgreSQL, Docker, Supabase, Firebase, Azure Container Apps, OpenTofu / Terraform, MLflow, GitHub Actions
+- Frontend & 3D Web: React 19, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, HTMX, Three.js, React Three Fiber, Streamlit, Gradio
 
 ## Key Projects
-- GraphOne AI Data Pipeline: Graph-based AI data intelligence pipeline for structured & unstructured knowledge processing (https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline)
-- StampedeZero - Crowd Safety AI: Real-time computer vision crowd density monitoring and early warning system using YOLOv8, PyTorch, and FastAPI (https://github.com/Mukilan-s18/StampedeZero)
-- Industrial Operations Brain: Agentic AI pipeline utilizing RAG and LangGraph for industrial manufacturing operations (https://github.com/Mukilan-s18/Industrial-Operations-Brain)
-- Ecosphere Management Platform: Full-stack ecological and resource management platform built with Next.js, Supabase, and TypeScript
+- Industrial Operations Brain: Agentic AI system fusing RAG + Knowledge Graph + Live IoT telemetry with LangGraph, Gemini, FastAPI, and Next.js (https://github.com/Mukilan-s18/Industrial-Operations-Brain)
+- StampedeZero - Crowd Safety AI: Real-time computer vision crowd density monitoring and early warning system using YOLOv8, PyTorch, FastAPI, and React (https://github.com/Mukilan-s18/StampedeZero)
+- TierGuard Entitlements Engine: Ultra-low-latency SaaS entitlements and real-time usage metering engine (<3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX (https://github.com/Mukilan-s18/TierGuard-Entitlements-Engine)
+- Bike-Share Ops Planner: Zero-leakage hourly bike-share demand forecaster & fleet planner with Optuna LightGBM, Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit (https://github.com/Mukilan-s18/bikeshare-ops-planner)
+- ConfigGuard (UC-04) Cloud SaaS: Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with Go, OpenTofu/Terraform, atomic concurrency locking, and A01–A12 compliance (https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS)
+- CompileAI: 7-stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications (https://github.com/Mukilan-s18/CompileAI)
+- GraphOne AI Data Pipeline: High-performance async crawler, LLM structuring, and entity resolution pipeline (https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline)
+- Ecosphere Management Platform: Full-stack ESG monitoring and sustainability gamification platform built with Next.js, Supabase, and TypeScript (https://github.com/Mukilan-s18/Ecosphere-Management-Platform)
+- Defect Detection System: Unsupervised industrial visual anomaly detection using PatchCore and WideResNet50 (https://github.com/Mukilan-s18/Defect-Detection)
+- Pump Diagnosis Challenge: Industrial pump fault diagnosis using ResNet18 transfer learning on STFT spectrograms (https://github.com/Mukilan-s18/PumpDiagnosisChallenge)
+- FIFA 2026 World Cup Predictor: ML pipeline and React web app running 10,000+ Monte Carlo simulations, validated on 2022 WC finalists (https://github.com/Mukilan-s18/FIFA-2026-WINNER-PREDICTION-MODEL)
+- AeroWeather Dashboard: Glassmorphic React 19 + Vite weather dashboard with live radar and CI/CD (https://github.com/Mukilan-s18/weather-app)
+- MNIST ANN Digit Classifier: TensorFlow/Keras ANN (98.08% accuracy) with MLflow tracking and Gradio demo (https://github.com/Mukilan-s18/mnist-ann-classifier)
+- Deep Learning Lab (Apple MPS): PyTorch 2.x CNN, LSTM, Autoencoder, and GAN experiments accelerated on Apple Silicon MPS using NASA telemetry & clinical datasets (https://github.com/Mukilan-s18/Deep-Learning)
 
 ## Honors & Certifications
 - Winner Position (1st Place): Online Workshop on AI/ML using Manufacturing Analytics (MANGO Platform) organized by Walmart Center for Tech Excellence, IIT Madras (June 2026).
 - Generative AI Internship at Altruisty Innovation Pvt Ltd (February 2026).
-- Data Analytics & Cybersecurity Simulations by Deloitte.
-- Deep Learning Onramp by MathWorks.
+- Applied Machine Learning and AI by CII, Centre for AI.
+- Machine Learning & Deep Learning Onramp by MathWorks.
+- Data Analytics & Cybersecurity Job Simulations by Deloitte.
+- NPTEL / IIT Madras: Understanding Incubation & Entrepreneurship (96%) and Business Fundamentals for Entrepreneurs (88%).

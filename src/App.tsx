@@ -201,7 +201,7 @@ export default function App() {
               <div className="bg-black border-t border-b border-white/[0.07] py-4 overflow-hidden">
                 <div className="flex items-center gap-14 animate-marquee whitespace-nowrap">
                   {[...Array(6)].flatMap(() =>
-                    ["MUKILAN", "AI/ML", "FULL-STACK", "PYTORCH", "FASTAPI", "LANGGRAPH", "NEXT.JS", "DOCKER"].map((t, i) => (
+                    ["MUKILAN", "AI/ML", "FULL-STACK", "PYTORCH", "GO", "FASTAPI", "LANGGRAPH", "NEXT.JS", "REDIS", "DOCKER"].map((t, i) => (
                       <span key={`${t}-${i}`} className="text-white/30 text-[10px] tracking-[0.35em] uppercase font-mono">
                         {t}
                       </span>

@@ -42,7 +42,7 @@ export default function About() {
     setDownloading(true);
     setCountdown(3);
 
-    const projectCardsHtml = projects.map(p => `
+    const projectCardsHtml = projects.filter(p => p.featured).map(p => `
       <div class="project">
         <h3>${p.title} (${p.tech})</h3>
         <p>${p.description || ''}</p>
@@ -137,25 +137,33 @@ export default function About() {
                     <h2 class="section-title">Technical Skills</h2>
                     <div class="skills-grid">
                         <div class="skill-category">
-                            <h3>AI & Machine Learning</h3>
+                            <h3>AI, ML &amp; Agentic Systems</h3>
                             <div class="skill-tags">
                                 <span class="skill-tag">Python</span>
-                                <span class="skill-tag">Scikit-Learn</span>
+                                <span class="skill-tag">PyTorch</span>
                                 <span class="skill-tag">TensorFlow</span>
                                 <span class="skill-tag">Keras</span>
-                                <span class="skill-tag">NumPy</span>
-                                <span class="skill-tag">Pandas</span>
+                                <span class="skill-tag">Scikit-Learn</span>
+                                <span class="skill-tag">LightGBM</span>
+                                <span class="skill-tag">LangGraph</span>
+                                <span class="skill-tag">RAG &amp; Gemini</span>
+                                <span class="skill-tag">YOLOv8</span>
+                                <span class="skill-tag">NumPy &amp; Pandas</span>
                             </div>
                         </div>
                         <div class="skill-category">
-                            <h3>Software Development</h3>
+                            <h3>Full-Stack, Cloud &amp; Systems</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">Java</span>
-                                <span class="skill-tag">JavaScript</span>
-                                <span class="skill-tag">React.js</span>
-                                <span class="skill-tag">Node.js</span>
-                                <span class="skill-tag">SQL</span>
-                                <span class="skill-tag">Firebase</span>
+                                <span class="skill-tag">Go</span>
+                                <span class="skill-tag">TypeScript</span>
+                                <span class="skill-tag">React &amp; Next.js</span>
+                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">Redis</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">Supabase &amp; Firebase</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Azure &amp; Terraform</span>
+                                <span class="skill-tag">HTMX</span>
                             </div>
                         </div>
                     </div>
@@ -402,27 +410,27 @@ export default function About() {
               "
             >
               <p>
-                I'm Mukilan, a B.Tech student specializing in Artificial Intelligence and Machine Learning at Rajalakshmi Engineering College.
+                I'm Mukilan S, a B.Tech student specializing in Artificial Intelligence and Machine Learning at Rajalakshmi Engineering College, Chennai (Class of 2028).
               </p>
 
               <p>
-                My journey into tech began with a fascination for data and how it can be used to predict future outcomes. I quickly developed a strong interest in Python, deep learning, and predictive analytics.
+                My work spans production ML systems, computer vision, and deep learning in PyTorch and TensorFlow—from Apple Silicon MPS-accelerated neural architectures on NASA telemetry to zero-leakage demand forecasting with LightGBM, Chronos, MAPIE conformal intervals, and TreeSHAP.
               </p>
 
               <p>
-                Recently, I completed a Generative AI internship at Altruisty Innovation Pvt Ltd, which gave me valuable insights into building end-to-end AI solutions. 
+                I completed a Generative AI internship at Altruisty Innovation Pvt Ltd and won 1st Place in the AI/ML using Manufacturing Analytics (MANGO Platform) workshop organized by the Walmart Center for Tech Excellence, IIT Madras.
               </p>
 
               <p>
-                I enjoy building complex projects, from a predictive analytics engine for the FIFA World Cup using Scikit-Learn to a real-time AeroWeather dashboard using React. I'm always looking for opportunities to leverage modern software engineering practices to solve complex technical challenges.
+                Across 28+ public repositories on GitHub, I've built agentic AI pipelines like Industrial Operations Brain (LangGraph, Gemini, RAG + IoT), real-time edge vision systems like StampedeZero and PatchCore Defect Detection, and high-concurrency Go &amp; cloud SaaS engines like TierGuard and ConfigGuard on Azure Container Apps.
               </p>
 
               <p>
-                I know there's still a lot to learn in the ever-evolving field of AI, but I enjoy the process and always try to improve my skills step by step.
+                On the full-stack side, I craft interactive web applications using React 19, Next.js, TypeScript, FastAPI, Supabase, Firebase, and Three.js—combining predictive intelligence with clean, responsive software engineering.
               </p>
 
               <p>
-                My goal is to build a successful career in the tech industry by continuously improving my skills in AI and machine learning technologies while contributing to innovative and impactful projects.
+                My goal is to keep pushing the boundaries of applied AI, MLOps, and scalable cloud architecture—building, learning, and deploying systems that solve real-world problems.
               </p>
             </div>
           </div>
