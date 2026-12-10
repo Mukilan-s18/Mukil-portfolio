@@ -52,7 +52,7 @@ export default function About() {
 
     const honoursHtml = honours.map(h => `
       <div class="education-item" style="border-left: 3px solid #ffb703;">
-        <h3>🏆 ${h.title} - <span style="color: #ffb703;">${h.award}</span></h3>
+        <h3>🏆 ${h.title} (<span style="color: #ffb703;">${h.award}</span>)</h3>
         <p style="color: #888; font-size: 12px; margin-bottom: 6px;">${h.issuer} | ${h.date}</p>
         <p>${h.description}</p>
       </div>

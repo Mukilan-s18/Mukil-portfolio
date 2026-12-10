@@ -105,7 +105,7 @@ export default function FrontendDeveloperSection() {
           style={{ color: "rgba(255,255,255,0.6)", fontFamily: "Poppins, sans-serif" }}
         >
           Building production-ready ML models &amp; intelligent full-stack apps.
-          From edge AI to agentic pipelines - turning complex data into real solutions.
+          From edge AI to agentic pipelines, turning complex data into real solutions.
         </motion.p>
 
         <motion.div

@@ -91,7 +91,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "StampedeZero - Crowd Safety AI",
+    title: "StampedeZero: Crowd Safety AI",
     tech: "YOLOv8 • PyTorch • FastAPI • React",
     thumbnail: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/StampedeZero",
@@ -119,11 +119,11 @@ export const projects: Project[] = [
     tech: "Go • Azure • OpenTofu • Docker",
     thumbnail: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS",
-    description: "Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with atomic concurrency locking, OpenTofu/Terraform IaC, and A01–A12 compliance.",
+    description: "Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with atomic concurrency locking, OpenTofu/Terraform IaC, and A01 to A12 compliance.",
     featured: true,
   },
   {
-    title: "CompileAI - App Spec Compiler",
+    title: "CompileAI: App Spec Compiler",
     tech: "Python • FastAPI • Next.js • OpenAI",
     thumbnail: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2070&auto=format&fit=crop",
     github: "https://github.com/Mukilan-s18/CompileAI",

@@ -24,10 +24,10 @@ He is pursuing a B.Tech in Artificial Intelligence & Machine Learning at Rajalak
 
 ## Key Projects
 - Industrial Operations Brain: Agentic AI system fusing RAG + Knowledge Graph + Live IoT telemetry with LangGraph, Gemini, FastAPI, and Next.js (https://github.com/Mukilan-s18/Industrial-Operations-Brain)
-- StampedeZero - Crowd Safety AI: Real-time computer vision crowd density monitoring and early warning system using YOLOv8, PyTorch, FastAPI, and React (https://github.com/Mukilan-s18/StampedeZero)
+- StampedeZero (Crowd Safety AI): Real-time computer vision crowd density monitoring and early warning system using YOLOv8, PyTorch, FastAPI, and React (https://github.com/Mukilan-s18/StampedeZero)
 - TierGuard Entitlements Engine: Ultra-low-latency SaaS entitlements and real-time usage metering engine (<3.8ms P99) built with Go, Redis, PostgreSQL, and HTMX (https://github.com/Mukilan-s18/TierGuard-Entitlements-Engine)
 - Bike-Share Ops Planner: Zero-leakage hourly bike-share demand forecaster & fleet planner with Optuna LightGBM, Chronos-T5-Mini, MAPIE conformal intervals, TreeSHAP XAI, and Streamlit (https://github.com/Mukilan-s18/bikeshare-ops-planner)
-- ConfigGuard (UC-04) Cloud SaaS: Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with Go, OpenTofu/Terraform, atomic concurrency locking, and A01–A12 compliance (https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS)
+- ConfigGuard (UC-04) Cloud SaaS: Multi-tenant cloud configuration comparison SaaS on Azure Container Apps with Go, OpenTofu/Terraform, atomic concurrency locking, and A01 to A12 compliance (https://github.com/Mukilan-s18/UC-04-Configuration-comparison-SaaS)
 - CompileAI: 7-stage AI compiler pipeline converting natural language product requirements into validated, executable application specifications (https://github.com/Mukilan-s18/CompileAI)
 - GraphOne AI Data Pipeline: High-performance async crawler, LLM structuring, and entity resolution pipeline (https://github.com/Mukilan-s18/GraphOne-ai-data-intelligence-pipeline)
 - Ecosphere Management Platform: Full-stack ESG monitoring and sustainability gamification platform built with Next.js, Supabase, and TypeScript (https://github.com/Mukilan-s18/Ecosphere-Management-Platform)

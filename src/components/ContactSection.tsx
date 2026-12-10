@@ -278,7 +278,7 @@ export default function ContactSection() {
                                     </div>
 
                                     <p className="text-sm text-white/35 leading-relaxed">
-                                        Your message opens directly in WhatsApp-no spam, just real connection.
+                                        Your message opens directly in WhatsApp. No spam, just real connection.
                                     </p>
                                 </div>
 
